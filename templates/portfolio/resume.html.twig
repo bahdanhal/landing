@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="/portfolio-resume.css">
 {% endblock %}
 {% block head_scripts %}
-  <script type="application/ld+json">{{ {'@context':'https://schema.org','@type':'ProfilePage','mainEntity':{'@type':'Person','@id':'https://bahdanhal.pl/#bahdan','name':'Bahdan Hal','jobTitle':'Senior Backend & Systems Engineer','email':portfolio_email,'url':'https://bahdanhal.pl/resume','address':{'@type':'PostalAddress','addressLocality':'Gdańsk','addressCountry':'PL'},'sameAs':['https://www.linkedin.com/in/bahdan-hal/','https://github.com/bahdanhal','https://www.upwork.com/freelancers/~014111a2d384da6af9'],'knowsAbout':['PHP','Symfony','Laravel','PostgreSQL','Docker','Linux','Caddy','MCP','System Architecture']}}|json_encode(constant('JSON_UNESCAPED_SLASHES') b-or constant('JSON_UNESCAPED_UNICODE'))|raw }}</script>
+  <script type="application/ld+json">{{ {'@context':'https://schema.org','@type':'ProfilePage','mainEntity':{'@type':'Person','@id':'https://bahdanhal.pl/#bahdan','name':'Bahdan Hal','jobTitle':('resume_page.role'|trans),'email':portfolio_email,'url':'https://bahdanhal.pl/resume','address':{'@type':'PostalAddress','addressLocality':'Gdańsk','addressCountry':'PL'},'sameAs':['https://www.linkedin.com/in/bahdan-hal/','https://github.com/bahdanhal','https://www.upwork.com/freelancers/~014111a2d384da6af9'],'knowsAbout':['PHP','Symfony','Laravel','PostgreSQL','Docker','Linux','Caddy','MCP','System Architecture']}}|json_encode(constant('JSON_UNESCAPED_SLASHES') b-or constant('JSON_UNESCAPED_UNICODE'))|raw }}</script>
 {% endblock %}
 
 {% block body %}

@@ -1,11 +1,11 @@
 base:
     skip_content: "Przejdź do głównej treści"
-    default_title: "Bahdan Hal · Web & Backend Engineer"
+    default_title: "Bahdan Hal · Full-Stack Engineer"
     home_label: "Strona główna Bahdana Hala"
     brand: "Bahdan Hal"
     brand_short: "Bahdan Hal"
     navigation: "Nawigacja i język"
-    footer_role: "Senior Backend & Systems Engineer · Systemy produkcyjne"
+    footer_role: "Senior Full-Stack Engineer · Systemy produkcyjne"
     footer_navigation: "Linki zawodowe"
     contact: "Kontakt"
     resume: "CV"
@@ -57,12 +57,12 @@ contact:
 
 about:
     meta:
-        title: "Bahdan Hal · Web & Backend Engineer - Gdańsk, Polska"
-        description: "Historia zawodowa, doświadczenie i autorskie projekty Bahdana Hala. Senior backend engineer specjalizujący się w Symfony, Laravelu, Linuksie i integracjach AI."
-    role_short: "Backend & Systems Engineer"
-    eyebrow: "Inżynier systemowy i backendowiec"
+        title: "Bahdan Hal · Full-Stack Engineer - Gdańsk, Polska"
+        description: "Historia zawodowa, doświadczenie i autorskie projekty Bahdana Hala. Senior full-stack engineer specjalizujący się w Symfony, Laravelu, Linuksie i integracjach AI."
+    role_short: "Full-Stack Engineer"
+    eyebrow: "Inżynier full-stack"
     heading: "Bahdan Hal"
-    intro: "Jestem inżynierem backendu i systemów z Gdańska. Pracuję z PHP, Symfony, Laravelem, Linuksem i integracjami AI."
+    intro: "Jestem inżynierem full-stack z Gdańska. Pracuję z PHP, Symfony, Laravelem, Linuksem i integracjami AI."
     cta_resume: "Zobacz techniczne CV"
     cta_services: "Zobacz ofertę usług"
     cta_contact: "Skontaktuj się"
@@ -101,15 +101,15 @@ about:
 
 resume_page:
     meta:
-        title: "Bahdan Hal · CV i profil techniczny - Senior Backend Engineer"
+        title: "Bahdan Hal · CV i profil techniczny - Senior Full-Stack Engineer"
         description: "Pełne techniczne CV Bahdana Hala: 5+ lat doświadczenia z PHP, Symfony, Laravel, PostgreSQL, Docker, Linux, AI i serwerami MCP. Pobierz plik PDF."
     eyebrow: "Curriculum vitae"
     heading: "Bahdan Hal"
-    role: "Senior Backend & Systems Engineer"
+    role: "Senior Full-Stack Engineer"
     location: "Gdańsk, Polska"
     download_pdf: "Pobierz CV (PDF)"
     summary_title: "Podsumowanie zawodowe"
-    summary_text: "Senior Backend i Systems Engineer z ponad 5-letnim doświadczeniem. Projektuję skalowalne systemy webowe, mikroserwisy i integracje AI. Modernizowałem platformy PHP dla milionów użytkowników, wydajne bazy danych oraz bezpieczną infrastrukturę Linux/Docker. Stawiam na czystą architekturę, pragmatyzm i testy automatyczne."
+    summary_text: "Senior Full-Stack Engineer z ponad 5-letnim doświadczeniem. Projektuję skalowalne systemy webowe, mikroserwisy i integracje AI. Modernizowałem platformy PHP dla milionów użytkowników, wydajne bazy danych oraz bezpieczną infrastrukturę Linux/Docker. Stawiam na czystą architekturę, pragmatyzm i testy automatyczne."
     experience_title: "Doświadczenie zawodowe"
     skills_title: "Umiejętności techniczne"
     education_title: "Wykształcenie i języki"

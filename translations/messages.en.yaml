@@ -1,11 +1,11 @@
 base:
     skip_content: "Skip to main content"
-    default_title: "Bahdan Hal · Web & Backend Engineer"
+    default_title: "Bahdan Hal · Full-Stack Engineer"
     home_label: "Bahdan Hal home"
     brand: "Bahdan Hal"
     brand_short: "Bahdan Hal"
     navigation: "Navigation and language"
-    footer_role: "Senior Backend & Systems Engineer · Production Systems"
+    footer_role: "Senior Full-Stack Engineer · Production Systems"
     footer_navigation: "Professional links"
     contact: "Contact"
     resume: "Résumé"
@@ -57,12 +57,12 @@ contact:
 
 about:
     meta:
-        title: "Bahdan Hal · Web & Backend Engineer - Gdańsk, Poland"
-        description: "Personal story, professional experience, and ecosystem products of Bahdan Hal. Senior backend engineer specializing in Symfony, Laravel, Linux, and AI integrations."
-    role_short: "Backend & Systems Engineer"
-    eyebrow: "Senior backend & systems engineer"
+        title: "Bahdan Hal · Full-Stack Engineer - Gdańsk, Poland"
+        description: "Personal story, professional experience, and ecosystem products of Bahdan Hal. Senior full-stack engineer specializing in Symfony, Laravel, Linux, and AI integrations."
+    role_short: "Full-Stack Engineer"
+    eyebrow: "Senior full-stack engineer"
     heading: "Bahdan Hal"
-    intro: "I am a backend and systems engineer based in Gdańsk, Poland. I work with PHP, Symfony, Laravel, Linux, and AI integrations."
+    intro: "I am a full-stack engineer based in Gdańsk, Poland. I work with PHP, Symfony, Laravel, Linux, and AI integrations."
     cta_resume: "View Technical Résumé"
     cta_services: "Explore Services"
     cta_contact: "Get in Touch"
@@ -101,15 +101,15 @@ about:
 
 resume_page:
     meta:
-        title: "Bahdan Hal · Résumé & Technical Profile - Senior Backend Engineer"
+        title: "Bahdan Hal · Résumé & Technical Profile - Senior Full-Stack Engineer"
         description: "Full technical resume of Bahdan Hal: 5+ years of experience with PHP, Symfony, Laravel, PostgreSQL, Docker, Linux, AI & MCP integrations. Download PDF."
     eyebrow: "Curriculum vitae"
     heading: "Bahdan Hal"
-    role: "Senior Backend & Systems Engineer"
+    role: "Senior Full-Stack Engineer"
     location: "Gdańsk, Poland"
     download_pdf: "Download Résumé (PDF)"
     summary_title: "Executive Summary"
-    summary_text: "Senior Backend and Systems Engineer with 5+ years of production experience designing high-throughput web systems, distributed microservices, and practical AI integrations. Proven track record of modernizing legacy PHP platforms serving millions of users, architecting robust database schemas, and building hardened Linux/Docker infrastructure. Strong advocate for clean architecture, pragmatic engineering, and test-driven reliability."
+    summary_text: "Senior Full-Stack Engineer with 5+ years of production experience designing high-throughput web systems, distributed microservices, and practical AI integrations. Proven track record of modernizing legacy PHP platforms serving millions of users, architecting robust database schemas, and building hardened Linux/Docker infrastructure. Strong advocate for clean architecture, pragmatic engineering, and test-driven reliability."
     experience_title: "Professional Experience"
     skills_title: "Technical Expertise"
     education_title: "Education & Languages"

@@ -23,12 +23,12 @@
     {% endif %}
     {% if app.request %}<meta property="og:url" content="https://bahdanhal.pl{{ app.request.pathInfo }}">{% endif %}
     {% block og_image %}
-    <meta property="og:image" content="https://bahdanhal.pl/og-image.jpg">
+    <meta property="og:image" content="https://bahdanhal.pl/og-image.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Bahdan Hal, backend and systems engineer, bahdanhal.pl">
-    <meta name="twitter:image" content="https://bahdanhal.pl/og-image.jpg">
+    <meta property="og:image:alt" content="Bahdan Hal, Full-Stack Engineer, bahdanhal.pl">
+    <meta name="twitter:image" content="https://bahdanhal.pl/og-image.jpg?v=2">
     {% endblock %}
   {% endblock %}
   <meta name="theme-color" content="#fafafa">
@@ -48,7 +48,7 @@
   {% block final_stylesheets %}{% endblock %}
   <link rel="stylesheet" href="/contact-details.css?v=20261114-a11y">
   <script src="/contact.js" defer></script>
-  <script type="application/ld+json">{{ {'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':'https://bahdanhal.pl/#website','url':'https://bahdanhal.pl/','name':'Bahdan Hal','inLanguage':['en','pl'],'publisher':{'@id':'https://bahdanhal.pl/#bahdan'},'author':{'@id':'https://bahdanhal.pl/#bahdan'},'dateModified':'2026-08-22'},{'@type':'Person','@id':'https://bahdanhal.pl/#bahdan','name':'Bahdan Hal','url':'https://bahdanhal.pl/','jobTitle':'Backend Engineer','email':portfolio_email,'sameAs':['https://www.linkedin.com/in/bahdan-hal/','https://github.com/bahdanhal','https://www.instagram.com/bahdan.hal/','https://www.facebook.com/profile.php?id=100008404566585','https://www.upwork.com/freelancers/~014111a2d384da6af9']}]}|json_encode(constant('JSON_UNESCAPED_SLASHES') b-or constant('JSON_UNESCAPED_UNICODE'))|raw }}</script>
+  <script type="application/ld+json">{{ {'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':'https://bahdanhal.pl/#website','url':'https://bahdanhal.pl/','name':'Bahdan Hal','inLanguage':['en','pl'],'publisher':{'@id':'https://bahdanhal.pl/#bahdan'},'author':{'@id':'https://bahdanhal.pl/#bahdan'},'dateModified':'2026-08-22'},{'@type':'Person','@id':'https://bahdanhal.pl/#bahdan','name':'Bahdan Hal','url':'https://bahdanhal.pl/','jobTitle':('resume_page.role'|trans),'email':portfolio_email,'sameAs':['https://www.linkedin.com/in/bahdan-hal/','https://github.com/bahdanhal','https://www.instagram.com/bahdan.hal/','https://www.facebook.com/profile.php?id=100008404566585','https://www.upwork.com/freelancers/~014111a2d384da6af9']}]}|json_encode(constant('JSON_UNESCAPED_SLASHES') b-or constant('JSON_UNESCAPED_UNICODE'))|raw }}</script>
   {% block head_scripts %}{% endblock %}
 </head>
 {% set current_route = app.request ? (app.request.attributes.get('_route') ?: 'landing') : 'landing' %}

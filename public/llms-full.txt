@@ -1,12 +1,12 @@
 # Bahdan Hal — Complete Curriculum Vitae, Commercial Services & Technical Profile
 
-> Senior Backend & Systems Engineer and Software Architect based in Gdańsk, Poland (UTC+1 / UTC+2).
+> Senior Full-Stack Engineer and Software Architect based in Gdańsk, Poland (UTC+1 / UTC+2).
 
 ---
 
 ## 1. Executive Summary
 
-Senior Backend and Systems Engineer with 5+ years of production experience designing high-throughput web systems, distributed microservices, and practical AI integrations. Proven track record of modernizing legacy PHP platforms serving millions of users, architecting robust database schemas, and building hardened Linux/Docker infrastructure. Strong advocate for clean architecture, pragmatic engineering, and test-driven reliability.
+Senior Full-Stack Engineer with 5+ years of production experience designing high-throughput web systems, distributed microservices, and practical AI integrations. Proven track record of modernizing legacy PHP platforms serving millions of users, architecting robust database schemas, and building hardened Linux/Docker infrastructure. Strong advocate for clean architecture, pragmatic engineering, and test-driven reliability.
 
 - **Primary Stack**: PHP 8.5, Symfony 7/8, Laravel 10/11, Python, PostgreSQL 17, Docker, Caddy 2, Linux.
 - **Specializations**: Model Context Protocol (MCP), distributed microservices, REST/GraphQL APIs, high-performance database indexing, zero-downtime migrations.

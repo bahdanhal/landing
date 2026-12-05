@@ -26,7 +26,7 @@ final readonly class PortfolioPublicTools
     {
         return json_encode([
             'engineer' => 'Bahdan Hal',
-            'role' => 'Senior Backend & Systems Engineer / Software Architect',
+            'role' => 'Senior Full-Stack Engineer / Software Architect',
             'pricing' => [
                 'standard_contract_rate' => '€35/hour',
                 'currency' => 'EUR',
@@ -193,9 +193,9 @@ final readonly class PortfolioPublicTools
     {
         return json_encode([
             'engineer' => 'Bahdan Hal',
-            'role' => 'Senior Backend & Systems Engineer / Software Architect',
+            'role' => 'Senior Full-Stack Engineer / Software Architect',
             'location' => 'Gdańsk, Poland',
-            'summary' => 'Senior Backend and Systems Engineer with 5+ years of production experience '
+            'summary' => 'Senior Full-Stack Engineer with 5+ years of production experience '
                 . 'designing high-throughput web systems, distributed microservices, and practical AI integrations. '
                 . 'Modernizes legacy platforms, architects robust database schemas, and builds hardened Linux/Docker '
                 . 'infrastructure. Strong advocate for clean architecture, pragmatic engineering, and test-driven reliability.',
