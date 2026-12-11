@@ -5,16 +5,89 @@
     <title>Bahdan Hal - Resume</title>
     <style>
         @media print {
-            @page {
-                margin: 0.65cm;
+            @page { size: A4; margin: 0.25cm; }
+
+            html, body {
+                margin: 0;
+                padding: 0;
+                width: auto;
+                max-width: none;
+                background: #1f2933 !important;
+                color: #ecf0f1 !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
             }
-            body { margin: 0; padding: 0; }
+
+            body { font-size: 5.8px; line-height: 1; zoom: 0.96; }
+            header { padding-bottom: 0; margin-bottom: 1px; }
+            h1 { font-size: 16px; }
+            .headline { font-size: 8px; white-space: nowrap; }
+            .contact-info { font-size: 6.5px; line-height: 1.05; }
+            #summary p { margin: 0; }
+            h2 { font-size: 8.4px; padding: 1px 5px; margin: 2px 0 1px; }
+            .skills-grid { gap: 1px 15px; }
+            #skills h2, #experience h2 { padding-top: 0.5px; padding-bottom: 0.5px; margin: 1px 0 0.5px; }
+            .job { margin-bottom: 0; break-inside: avoid; }
+            .job-header { font-size: 8.4px; margin-bottom: 0.5px; }
+            ul { padding-left: 11px; margin: 0; }
+            li { margin-bottom: 0; }
+            hr { margin: 0.5px 0; }
+            .skills-used { font-size: 5.3px; margin: 0.5px 0 0; }
+            .projects-table { border-spacing: 4px 0; margin-left: -4px; }
+            .project-card { padding: 2px 5px; }
+            .project-link { font-size: 6.2px; }
+            .project-card p { margin: 0.5px 0 0; }
+            .edu-item { margin-bottom: 1px; }
+            .unfinished { font-size: 7px; }
+            #education p { margin: 0.5px 0 !important; }
+            #languages { margin-top: 1px !important; }
+            #languages h2 { margin-bottom: 0.5px; }
+            .footer-grid {
+                display: table;
+                width: 100%;
+                table-layout: fixed;
+                break-inside: avoid;
+            }
+            .footer-grid > section {
+                display: table-cell;
+                vertical-align: top;
+                padding-right: 6px;
+            }
+            .footer-grid > section:nth-child(1) { width: 30%; }
+            .footer-grid > section:nth-child(2) { width: 45%; }
+            .footer-grid > section:nth-child(3) { width: 25%; padding-right: 0; }
+            .footer-grid h2 { font-size: 10px; padding: 2px 5px; margin: 0 0 3px; }
+            .footer-grid .job-header { font-size: 9.4px; }
+            .footer-grid .job-header > span:last-child {
+                white-space: nowrap;
+                flex-shrink: 0;
+                margin-left: 6px;
+            }
+            .footer-grid p { font-size: 7.8px; line-height: 1.15; }
+            .footer-grid .projects-table,
+            .footer-grid .projects-table tbody,
+            .footer-grid .projects-table tr {
+                display: block;
+                width: 100%;
+                margin-left: 0;
+                border-spacing: 0;
+            }
+            .footer-grid .project-card {
+                display: block;
+                width: auto;
+                padding: 4px 5px;
+                margin-bottom: 3px;
+            }
+            .footer-grid .project-name { font-size: 9.5px; }
+            .footer-grid .project-description { font-size: 7.8px; }
+            .footer-grid #languages p { font-size: 9px; line-height: 1.22; }
         }
 
         body {
-            font-family: 'Segoe UI', Arial, sans-serif;
+            font-family: Arial, Helvetica, sans-serif;
             line-height: 1.4;
-            color: #2c3e50;
+            background: #1f2933;
+            color: #ecf0f1;
             max-width: 850px;
             margin: 0 auto;
             padding: 5px 25px;
@@ -22,7 +95,7 @@
         }
 
         header {
-            border-bottom: 2px solid #3498db;
+            border-bottom: 2px solid #5dade2;
             padding-bottom: 8px;
             margin-bottom: 10px;
             display: flex;
@@ -30,14 +103,15 @@
             align-items: center;
         }
         h1 { margin: 0; font-size: 26px; text-transform: uppercase; letter-spacing: 0.5px; }
+        .headline { font-weight: bold; color: #bdc3c7; font-size: 15px; }
         .contact-info { text-align: right; font-size: 11.5px; line-height: 1.3; }
-        .contact-info a { color: #2980b9; text-decoration: none; }
+        .contact-info a { color: #7ec8f5; text-decoration: none; }
 
         h2 {
-            background: #f4f7f9;
-            border-left: 4px solid #3498db;
+            background: #2c3e50;
+            border-left: 4px solid #5dade2;
             padding: 4px 10px;
-            color: #2c3e50;
+            color: #ecf0f1;
             text-transform: uppercase;
             font-size: 14px;
             margin: 12px 0 8px 0;
@@ -45,22 +119,36 @@
 
         .job { margin-bottom: 8px; }
         .job-header { display: flex; justify-content: space-between; font-weight: bold; font-size: 14.5px; margin-bottom: 2px; }
-        .job-title { color: #2980b9; }
-
+        .job-title { color: #7ec8f5; }
         ul { padding-left: 18px; margin: 4px 0; }
         li { margin-bottom: 2px; }
-
-        hr { border: 0; border-top: 1px solid #eee; margin: 6px 0; }
-
+        hr { border: 0; border-top: 1px solid #46535e; margin: 6px 0; }
         .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 30px; }
-        .skill-category { font-weight: bold; color: #34495e; }
-
+        .skill-category { font-weight: bold; color: #bdc3c7; }
         .edu-item { margin-bottom: 4px; }
-        .unfinished { color: #7f8c8d; font-style: italic; font-size: 12.5px; }
+        .unfinished { color: #bdc3c7; font-style: italic; font-size: 12.5px; }
         p { margin: 5px 0; }
         #languages { margin-top: 4px !important; break-inside: avoid; }
         #languages h2 { margin-bottom: 2px; }
         #languages p { margin: 0; }
+
+        #projects { break-inside: avoid; }
+        .projects-table { width: 100%; border-collapse: separate; border-spacing: 8px 0; margin-left: -8px; }
+        .project-card {
+            width: 50%;
+            vertical-align: top;
+            border: 1px solid #dce6ec;
+            border-left: 3px solid #3498db;
+            background: #f4f7f9;
+            color: #2c3e50;
+            padding: 6px 9px;
+            border-radius: 2px;
+        }
+        .project-name { font-weight: bold; color: #2980b9; }
+        .project-link { color: #7f8c8d; font-size: 10px; margin-left: 4px; }
+        .project-description { color: #2c3e50; }
+        .project-card p { margin: 2px 0 0; }
+        .skills-used { color: #bdc3c7; font-size: 10px; margin: 3px 0 0; }
     </style>
 </head>
 <body>
@@ -68,11 +156,11 @@
 <header>
     <div>
         <h1>Bahdan Hal</h1>
-        <div style="font-weight:bold; color:#34495e; font-size:16px;">PHP Developer | Full-Stack Engineer</div>
+        <div class="headline">Full-Stack Engineer</div>
     </div>
     <div class="contact-info">
         Gdańsk, Poland | +48 721 667 204 | <a href="mailto:bahdan.hal@hotmail.com">bahdan.hal@hotmail.com</a><br>
-        <a href="https://linkedin.com/in/bahdan-hal/">linkedin.com/in/bahdan-hal/</a> | <a href="https://github.com/bahdanhal/">github.com/bahdanhal/</a><br>
+ <a href="https://pl.linkedin.com/in/bahdan-hal/">pl.linkedin.com/in/bahdan-hal/</a> | <a href="https://github.com/bahdanhal/">github.com/bahdanhal/</a><br>
         <a href="https://bahdanhal.pl/">bahdanhal.pl</a>
     </div>
 </header>
@@ -95,54 +183,83 @@
     <h2>Professional Experience</h2>
     <div class="job">
         <div class="job-header">
-            <span class="job-title">Backend Developer @ Freedom Mobile</span>
-            <span>Apr 2026 – Sep 2026</span>
+            <span class="job-title">Full-stack developer | web24 sp. z o. o.</span>
+            <span>Sep 2026 – Present</span>
         </div>
         <ul>
-            <li><strong>Backend Architecture:</strong> Developed and modernized PHP/Symfony backend services for the TVA telecommunications platform, working with distributed architecture and containerized environments on Kubernetes and Microsoft Azure.</li>
-            <li><strong>Enterprise Integrations:</strong> Implemented and maintained integrations and bidirectional data flows across Microsoft Dynamics, SAP, Salesforce, internal services and third-party systems.</li>
-            <li><strong>Administrative MCP:</strong> Designed and developed MCP tools for application administration, enabling secure and structured access to operational workflows.</li>
-            <li><strong>AI Development Workflows:</strong> Built BMAD agents and reusable skills in Devin AI to standardize repeatable development, debugging and maintenance workflows.</li>
-            <li><strong>Reliability &amp; Performance:</strong> Diagnosed complex production issues, fixed memory leaks and improved application stability and availability.</li>
+            <li>Developing and maintaining in-house products and client projects using Laravel and Vue for logistics and e-learning.</li>
         </ul>
     </div>
     <hr>
     <div class="job">
         <div class="job-header">
-            <span class="job-title">PHP Developer @ Gdańskie Wydawnictwo Oświatowe</span>
-            <span>Aug 2022 – Apr 2026</span>
-        </div>
-        <ul>
-            <li><strong>Scaling & Migration:</strong> Migrated legacy modules to Symfony/Laravel for platforms serving millions of users using Docker Swarm containerization.</li>
-            <li><strong>Product Delivery:</strong> Developed interactive textbook players and editorial tools; rebuilt "Kompozytor klasówek" from scratch, integrating Gemini LLM for exercise generation (text/LaTeX); implemented API for ML-trainings agent (visual page recognition); built backend for "Let's Cook Together 2".</li>
-            <li><strong>Agile:</strong> Active development in a Polish-speaking Scrum team (3 BE, 2 FE, QA, PM, BA).</li>
-        </ul>
-    </div>
-    <hr>
-    <div class="job">
-        <div class="job-header">
-            <span class="job-title">Independent Technical Consultant</span>
+            <span class="job-title">Independent Technical Consultant | Remote</span>
             <span>Mar 2022 – Present</span>
         </div>
         <ul>
-            <li><strong>Security:</strong> Recovered hacked Linux servers, conducted malware audits (Maldet), and hardened OS security (Fail2Ban, SSH, Firewalls).</li>
-            <li><strong>Infrastructure:</strong> Resolved SMTP hijacking incidents and optimized deliverability (SPF, DKIM, DMARC).</li>
-            <li><strong>Migrations:</strong> Managed full-stack migrations of complex platforms (Shopware) between providers (Hetzner, Contabo, AWS EC2) with 0% data loss.</li>
-            <li><strong>Integrations:</strong> Engineered custom API solutions for SMS gateways, maps, and CRM systems.</li>
-            <li><strong>RLVR tasks authoring:</strong> Created hard PHP tasks for frontier models as part of Quesma's research.</li>
+            <li><strong>Security:</strong> Recovered and hardened <strong>3 Linux servers</strong> hosting approximately <strong>30 websites and domains</strong>, conducting malware audits and implementing Fail2Ban, SSH and firewall hardening.</li>
+            <li><strong>Infrastructure:</strong> Resolved SMTP hijacking incidents affecting a hosting environment with approximately <strong>30 websites and domains</strong>, and improved email security through SPF, DKIM and DMARC configuration.</li>
+            <li><strong>Migrations:</strong> Managed full-stack migrations of complex Shopware platforms between Hetzner, Contabo and AWS EC2, preserving data integrity throughout the migration process with <strong>0% data loss</strong>.</li>
+            <li><strong>Integrations:</strong> Engineered custom API solutions for SMS gateways, maps and CRM systems.</li>
+            <li><strong>RLVR task creation:</strong> Created hard PHP RLVR tasks for frontier coding models as part of Quesma's research.</li>
         </ul>
+        <p class="skills-used"><strong>Skills used:</strong> PHP, Linux, AWS EC2, REST APIs, API integrations, security hardening, DNS/email authentication.</p>
     </div>
     <hr>
     <div class="job">
         <div class="job-header">
-            <span class="job-title">PHP Developer @ Manao-dev</span>
+            <span class="job-title">Backend Developer | Freedom Mobile | Remote</span>
+            <span>Apr 2026 – Sep 2026</span>
+        </div>
+        <ul>
+            <li><strong>Backend Architecture:</strong> Developed and modernized PHP/Symfony backend services for an internal telecommunications platform, where correctness and availability of business-critical data were essential to daily operations.</li>
+            <li><strong>Enterprise Integrations:</strong> Implemented and maintained bidirectional data flows between Microsoft Dynamics, SAP, Salesforce, internal services and third-party systems, ensuring consistency of business-critical data across the organization.</li>
+            <li><strong>Administrative MCP:</strong> Designed and developed <strong>5 MCP tools</strong> for application administration, covering around <strong>20 operational workflows</strong> and reducing manual support steps by <strong>80%</strong>.</li>
+            <li><strong>AI Development Workflows:</strong> Built BMAD agents and reusable skills in Devin AI to standardize repeatable development, debugging and maintenance workflows.</li>
+            <li><strong>Reliability &amp; Performance:</strong> Diagnosed complex production issues and fixed memory leaks, reducing peak memory usage by approximately <strong>5×</strong> and eliminating the main recurring causes of production incidents. Built AI-assisted diagnostic workflows that reduced incident investigation time from approximately <strong>3 days to 1 hour</strong>.</li>
+        </ul>
+        <p class="skills-used"><strong>Skills used:</strong> PHP, Symfony, Doctrine ORM, REST API design, PostgreSQL, Redis caching, RabbitMQ queues, Kubernetes, Azure, Docker, CI/CD, distributed systems.</p>
+    </div>
+    <hr>
+    <div class="job">
+        <div class="job-header">
+            <span class="job-title">PHP Developer | Gdańskie Wydawnictwo Oświatowe | Gdańsk, Poland</span>
+            <span>Aug 2022 – Apr 2026</span>
+        </div>
+        <ul>
+            <li><strong>Scaling &amp; Migration:</strong> Migrated legacy modules to Symfony/Laravel for educational platforms serving millions of users; supported peak load of approximately <strong>200,000 concurrently tracked connections across the shared Traefik ingress during the back-to-school period</strong>. Platform traffic increased by approximately <strong>40%</strong> during my tenure.</li>
+            <li><strong>Product Delivery:</strong> Owned backend delivery for multiple educational products, including interactive textbook players, editorial tools, AI-assisted exercise generation, visual page recognition and a backend for the game “Let’s Cook Together 2”.</li>
+            <li><strong>Agile:</strong> Collaborated in a cross-functional Scrum team of <strong>3 backend developers, 2 frontend developers, QA, PM and BA</strong> to deliver and operate education platforms across the school-year cycle.</li>
+        </ul>
+        <p class="skills-used"><strong>Skills used:</strong> PHP, Symfony, Laravel, Doctrine ORM, REST API design, MySQL, MongoDB, Redis caching, RabbitMQ queues, Docker Swarm, CI/CD, AI/ML integrations, backend system design.</p>
+    </div>
+    <hr>
+    <div class="job">
+        <div class="job-header">
+            <span class="job-title">PHP Developer | Manao-dev | Remote</span>
             <span>Jan 2021 – Mar 2022</span>
         </div>
         <ul>
-            <li>Outsourced development for telecommunication, e-commerce and automotive industry leaders.</li>
+            <li>Delivered backend development for telecommunication, e-commerce and automotive industry leaders.</li>
             <li>Implemented SMS/CRM integrations and handled high-volume data migrations.</li>
         </ul>
+        <p class="skills-used"><strong>Skills used:</strong> PHP, REST APIs, CRM integrations, data migrations.</p>
     </div>
+</section>
+
+<div class="footer-grid">
+<section id="projects">
+    <h2>Projects</h2>
+    <table class="projects-table">
+        <tr>
+            <td class="project-card">
+                <a class="project-name" href="https://obd-vault.com/">OBD Vault</a><span class="project-description"> — OBD-II diagnostics, live telemetry, and trip logging.</span>
+            </td>
+            <td class="project-card">
+                <span class="project-name">ileza.pl</span><span class="project-description"> — Polish goods price tracker.</span>
+            </td>
+        </tr>
+    </table>
 </section>
 
 <section id="education">
@@ -152,21 +269,22 @@
             <span>Gdańsk University of Technology (Politechnika Gdańska)</span>
             <span>2025 – Present</span>
         </div>
-        <p style="margin:2px 0;">Computer Science | <b>Part-time (Weekend program)</b></p>
+        <p style="margin:2px 0;"><strong>Engineering degree in Computer Science</strong> | Part-time (Weekend program) | Expected graduation: <strong>June 2029</strong></p>
     </div>
     <div class="edu-item" style="margin-top: 5px;">
         <div class="job-header">
             <span>Belarusian State University of Informatics and Radioelectronics</span>
             <span>2018 – 2021</span>
         </div>
-        <p class="unfinished" style="margin:2px 0;">Completed 3 years (Unfinished)</p>
+        <p class="unfinished" style="margin:2px 0;">Computer Science — studies discontinued</p>
     </div>
 </section>
 
 <section id="languages" style="margin-top: 10px;">
     <h2>Languages</h2>
-    <p><strong>Polish:</strong> C1 (Professional) | <strong>English:</strong> C1 (Professional) | <strong>German:</strong> A2 | <strong>Belarusian:</strong> Native | <strong>Russian:</strong> Native</p>
+    <p><strong>Polish:</strong> C1 | <strong>English:</strong> C1 | <strong>German:</strong> A2 | <strong>Belarusian:</strong> Native | <strong>Russian:</strong> Native</p>
 </section>
+</div>
 
 </body>
 </html>

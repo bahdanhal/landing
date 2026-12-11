@@ -52,7 +52,7 @@ final readonly class PortfolioPublicTools
                 [
                     'name' => 'StackHal',
                     'domain' => 'https://stackhal.com',
-                    'description' => 'Developer utilities (Caddyfile transpiler, Apple PKPass inspector, CIDR matrix, domain & SEO audits).',
+                    'description' => 'Technical SEO and GEO audits, Apple Wallet pass inspection, and AI Studio Local File Sync.',
                 ],
             ],
             'public_tools' => [

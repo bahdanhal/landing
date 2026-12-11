@@ -516,8 +516,8 @@ projects:
             en: 'Developer, SEO, and infrastructure tools'
             pl: 'Narzędzia dla programistów, SEO i infrastruktury'
         text:
-            en: 'A fast suite of online developer, SEO, and infrastructure utilities - from Caddyfile transpiling to PKPass inspection and CIDR calculations.'
-            pl: 'Zestaw szybkich narzędzi online dla programistów, DevOps i SEO - od transpilacji Caddyfile po analizę pakietów PKPass i kalkulator CIDR.'
+            en: 'Free tools for technical SEO and GEO audits, Apple Wallet pass inspection, and syncing reviewed AI Studio edits to a local project.'
+            pl: 'Bezpłatne narzędzia do audytów technicznych SEO i GEO, analizy kart Apple Wallet i synchronizacji sprawdzonych zmian z AI Studio z lokalnym projektem.'
 facts:
     -
         id: fact-1
