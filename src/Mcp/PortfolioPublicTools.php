@@ -318,7 +318,7 @@ final readonly class PortfolioPublicTools
             ],
             'contact' => [
                 'website' => 'https://bahdanhal.pl/resume',
-                'pdf_resume' => 'https://bahdanhal.pl/resume.pdf',
+                'pdf_resume' => 'https://bahdanhal.pl/resume.pdf?v=20261211',
                 'send_message_tool' => 'send_message',
             ],
         ], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR);
